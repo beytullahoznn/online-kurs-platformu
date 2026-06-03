@@ -1,0 +1,450 @@
+{
+  "ogrenciler": [
+    {
+      "ad": "Dença",
+      "email": "denca@gmail.com",
+      "yas": 20,
+      "tel": "0555 111 22 33",
+      "anne_tel": "0532 000 11 22",
+      "baba_tel": "0544 999 88 77",
+      "aldigi_kurslar": [
+        "Beşiktaş Tarihi",
+        "Mutfak Eğitimi #3",
+        "Tasarım Eğitimi #30",
+        "Tasarım Eğitimi #36",
+        "Yazılım Eğitimi #6",
+        "Yazılım Eğitimi #8"
+      ],
+      "sifre": "1234",
+      "frozen": false
+    },
+    {
+      "ad": "Ata",
+      "email": "ata@gmail.com",
+      "yas": 21,
+      "tel": "0555 222 33 44",
+      "anne_tel": "0532 111 22 33",
+      "baba_tel": "0544 888 77 66",
+      "aldigi_kurslar": [
+        "Beşiktaş Tarihi",
+        "Dil Eğitimi #15",
+        "Dil Eğitimi #17",
+        "Tasarım Eğitimi #36",
+        "Yazılım Eğitimi #8"
+      ],
+      "sifre": "1234",
+      "frozen": false
+    },
+    {
+      "ad": "Beyto",
+      "email": "beyto@gmail.com",
+      "yas": 19,
+      "tel": "0555 333 44 55",
+      "anne_tel": "0532 222 33 44",
+      "baba_tel": "0544 777 66 55",
+      "aldigi_kurslar": [
+        "Beşiktaş Tarihi",
+        "Müzik Eğitimi #18",
+        "Pazarlama Eğitimi #2",
+        "Yazılım Eğitimi #8"
+      ],
+      "sifre": "1234",
+      "frozen": false
+    },
+    {
+      "ad": "Cem",
+      "email": "cem@gmail.com",
+      "yas": 22,
+      "tel": "0555 444 55 66",
+      "anne_tel": "0532 333 44 55",
+      "baba_tel": "0544 666 55 44",
+      "aldigi_kurslar": [
+        "Beşiktaş Tarihi",
+        "Dil Eğitimi #15",
+        "Dil Eğitimi #16",
+        "Dil Eğitimi #32",
+        "Yazılım Eğitimi #8",
+        "Mutfak Eğitimi #38"
+      ],
+      "sifre": "2345",
+      "frozen": false
+    },
+    {
+      "ad": "Furkan",
+      "email": "furkan@gmail.com",
+      "yas": 20,
+      "tel": "0555 555 66 77",
+      "anne_tel": "0532 444 55 66",
+      "baba_tel": "0544 555 44 33",
+      "aldigi_kurslar": [
+        "Beşiktaş Tarihi",
+        "Dil Eğitimi #16",
+        "Mutfak Eğitimi #31",
+        "Müzik Eğitimi #18",
+        "Yapay Zeka Eğitimi #25",
+        "Yazılım Eğitimi #8"
+      ],
+      "sifre": "1234",
+      "frozen": false
+    },
+    {
+      "ad": "Muhammed",
+      "email": "muhammed@gmail.com",
+      "yas": 21,
+      "tel": "0555 666 77 88",
+      "anne_tel": "0532 555 66 77",
+      "baba_tel": "0544 444 33 22",
+      "aldigi_kurslar": [
+        "Beşiktaş Tarihi",
+        "Dil Eğitimi #15",
+        "Müzik Eğitimi #24",
+        "Pazarlama Eğitimi #2"
+      ],
+      "sifre": "1234",
+      "frozen": false
+    }
+  ],
+  "kurslar": [
+    {
+      "ad": "Yazılım Eğitimi #1",
+      "egitmen": "Hoca Faruk",
+      "puan": "5.0 ⭐",
+      "gun": "Pazartesi",
+      "saat": "19:00"
+    },
+    {
+      "ad": "Pazarlama Eğitimi #2",
+      "egitmen": "Hoca Maria",
+      "puan": "4.9 ⭐",
+      "gun": "Perşembe",
+      "saat": "09:00"
+    },
+    {
+      "ad": "Mutfak Eğitimi #3",
+      "egitmen": "Hoca Alex",
+      "puan": "4.6 ⭐",
+      "gun": "Salı",
+      "saat": "21:00"
+    },
+    {
+      "ad": "Tasarım Eğitimi #4",
+      "egitmen": "Hoca Faruk",
+      "puan": "5.0 ⭐",
+      "gun": "Çarşamba",
+      "saat": "09:00"
+    },
+    {
+      "ad": "Mutfak Eğitimi #5",
+      "egitmen": "Hoca Faruk",
+      "puan": "4.8 ⭐",
+      "gun": "Pazar",
+      "saat": "14:00"
+    },
+    {
+      "ad": "Yazılım Eğitimi #6",
+      "egitmen": "Hoca Zeynep",
+      "puan": "4.9 ⭐",
+      "gun": "Cuma",
+      "saat": "11:00"
+    },
+    {
+      "ad": "Yazılım Eğitimi #7",
+      "egitmen": "Hoca Alex",
+      "puan": "4.6 ⭐",
+      "gun": "Perşembe",
+      "saat": "21:00"
+    },
+    {
+      "ad": "Yazılım Eğitimi #8",
+      "egitmen": "Hoca Alex",
+      "puan": "4.9 ⭐",
+      "gun": "Çarşamba",
+      "saat": "11:00"
+    },
+    {
+      "ad": "Mutfak Eğitimi #9",
+      "egitmen": "Hoca Zeynep",
+      "puan": "4.8 ⭐",
+      "gun": "Cumartesi",
+      "saat": "16:00"
+    },
+    {
+      "ad": "Tasarım Eğitimi #10",
+      "egitmen": "Hoca Alex",
+      "puan": "4.6 ⭐",
+      "gun": "Cumartesi",
+      "saat": "09:00"
+    },
+    {
+      "ad": "Finans Eğitimi #11",
+      "egitmen": "Hoca Zeynep",
+      "puan": "4.6 ⭐",
+      "gun": "Cumartesi",
+      "saat": "11:00"
+    },
+    {
+      "ad": "Müzik Eğitimi #12",
+      "egitmen": "Hoca Can",
+      "puan": "4.7 ⭐",
+      "gun": "Perşembe",
+      "saat": "19:00"
+    },
+    {
+      "ad": "Dil Eğitimi #13",
+      "egitmen": "Hoca Alex",
+      "puan": "4.7 ⭐",
+      "gun": "Salı",
+      "saat": "21:00"
+    },
+    {
+      "ad": "Dil Eğitimi #14",
+      "egitmen": "Hoca Maria",
+      "puan": "4.9 ⭐",
+      "gun": "Perşembe",
+      "saat": "14:00"
+    },
+    {
+      "ad": "Dil Eğitimi #15",
+      "egitmen": "Hoca Can",
+      "puan": "4.6 ⭐",
+      "gun": "Salı",
+      "saat": "16:00"
+    },
+    {
+      "ad": "Dil Eğitimi #16",
+      "egitmen": "Hoca Can",
+      "puan": "4.6 ⭐",
+      "gun": "Salı",
+      "saat": "21:00"
+    },
+    {
+      "ad": "Dil Eğitimi #17",
+      "egitmen": "Hoca Faruk",
+      "puan": "4.9 ⭐",
+      "gun": "Cumartesi",
+      "saat": "09:00"
+    },
+    {
+      "ad": "Müzik Eğitimi #18",
+      "egitmen": "Hoca Maria",
+      "puan": "4.7 ⭐",
+      "gun": "Perşembe",
+      "saat": "09:00"
+    },
+    {
+      "ad": "Tasarım Eğitimi #19",
+      "egitmen": "Hoca Zeynep",
+      "puan": "4.6 ⭐",
+      "gun": "Cuma",
+      "saat": "19:00"
+    },
+    {
+      "ad": "Pazarlama Eğitimi #20",
+      "egitmen": "Hoca Alex",
+      "puan": "4.8 ⭐",
+      "gun": "Çarşamba",
+      "saat": "14:00"
+    },
+    {
+      "ad": "Mutfak Eğitimi #21",
+      "egitmen": "Hoca Faruk",
+      "puan": "4.7 ⭐",
+      "gun": "Pazar",
+      "saat": "16:00"
+    },
+    {
+      "ad": "Müzik Eğitimi #22",
+      "egitmen": "Hoca Maria",
+      "puan": "4.6 ⭐",
+      "gun": "Pazar",
+      "saat": "19:00"
+    },
+    {
+      "ad": "Yazılım Eğitimi #23",
+      "egitmen": "Hoca Alex",
+      "puan": "4.8 ⭐",
+      "gun": "Salı",
+      "saat": "09:00"
+    },
+    {
+      "ad": "Müzik Eğitimi #24",
+      "egitmen": "Hoca Faruk",
+      "puan": "4.9 ⭐",
+      "gun": "Çarşamba",
+      "saat": "14:00"
+    },
+    {
+      "ad": "Yapay Zeka Eğitimi #25",
+      "egitmen": "Hoca Alex",
+      "puan": "4.8 ⭐",
+      "gun": "Perşembe",
+      "saat": "14:00"
+    },
+    {
+      "ad": "Yapay Zeka Eğitimi #26",
+      "egitmen": "Hoca Faruk",
+      "puan": "4.9 ⭐",
+      "gun": "Çarşamba",
+      "saat": "11:00"
+    },
+    {
+      "ad": "Müzik Eğitimi #27",
+      "egitmen": "Hoca Zeynep",
+      "puan": "4.7 ⭐",
+      "gun": "Perşembe",
+      "saat": "11:00"
+    },
+    {
+      "ad": "Yapay Zeka Eğitimi #28",
+      "egitmen": "Hoca Alex",
+      "puan": "5.0 ⭐",
+      "gun": "Pazartesi",
+      "saat": "14:00"
+    },
+    {
+      "ad": "Yazılım Eğitimi #29",
+      "egitmen": "Hoca Alex",
+      "puan": "4.9 ⭐",
+      "gun": "Pazartesi",
+      "saat": "09:00"
+    },
+    {
+      "ad": "Tasarım Eğitimi #30",
+      "egitmen": "Hoca Alex",
+      "puan": "4.7 ⭐",
+      "gun": "Cumartesi",
+      "saat": "11:00"
+    },
+    {
+      "ad": "Mutfak Eğitimi #31",
+      "egitmen": "Hoca Can",
+      "puan": "5.0 ⭐",
+      "gun": "Perşembe",
+      "saat": "16:00"
+    },
+    {
+      "ad": "Dil Eğitimi #32",
+      "egitmen": "Hoca Can",
+      "puan": "4.7 ⭐",
+      "gun": "Cumartesi",
+      "saat": "16:00"
+    },
+    {
+      "ad": "Pazarlama Eğitimi #33",
+      "egitmen": "Hoca Alex",
+      "puan": "4.6 ⭐",
+      "gun": "Salı",
+      "saat": "16:00"
+    },
+    {
+      "ad": "Pazarlama Eğitimi #34",
+      "egitmen": "Hoca Alex",
+      "puan": "4.7 ⭐",
+      "gun": "Pazartesi",
+      "saat": "19:00"
+    },
+    {
+      "ad": "Dil Eğitimi #35",
+      "egitmen": "Hoca Faruk",
+      "puan": "4.6 ⭐",
+      "gun": "Perşembe",
+      "saat": "11:00"
+    },
+    {
+      "ad": "Tasarım Eğitimi #36",
+      "egitmen": "Hoca Faruk",
+      "puan": "5.0 ⭐",
+      "gun": "Salı",
+      "saat": "21:00"
+    },
+    {
+      "ad": "Tasarım Eğitimi #37",
+      "egitmen": "Hoca Maria",
+      "puan": "4.7 ⭐",
+      "gun": "Salı",
+      "saat": "14:00"
+    },
+    {
+      "ad": "Mutfak Eğitimi #38",
+      "egitmen": "Hoca Maria",
+      "puan": "4.6 ⭐",
+      "gun": "Salı",
+      "saat": "14:00"
+    },
+    {
+      "ad": "Tasarım Eğitimi #39",
+      "egitmen": "Hoca Maria",
+      "puan": "4.9 ⭐",
+      "gun": "Pazar",
+      "saat": "11:00"
+    },
+    {
+      "ad": "Finans Eğitimi #40",
+      "egitmen": "Hoca Alex",
+      "puan": "4.7 ⭐",
+      "gun": "Pazartesi",
+      "saat": "14:00"
+    },
+    {
+      "ad": "Beşiktaş Tarihi",
+      "egitmen": "Erdem KRAL",
+      "puan": "4.9 ⭐",
+      "gun": "Cumartesi",
+      "saat": "14:00"
+    }
+  ],
+  "sikayetler": [
+    {
+      "ogrenci": "Cem",
+      "metin": "erdem hocaya selamlar :D",
+      "tarih": "23.04.2026 01:15"
+    },
+    {
+      "ogrenci": "Ata",
+      "metin": "Beşiktaş tarihi dersi gördüğüm en mantıklı ders bu bir şikayet değildir onurdur onur.",
+      "tarih": "23.04.2026 01:44"
+    },
+    {
+      "ogrenci": "Cem",
+      "metin": "maria hoca ingilizce bilmeden ing anlatıyor",
+      "tarih": "23.04.2026 02:21"
+    },
+    {
+      "ogrenci": "Beyto",
+      "metin": "erdem hoca ders işlemiyor şikayetçiyim",
+      "tarih": "23.04.2026 03:30"
+    },
+    {
+      "ogrenci": "Muhammed",
+      "metin": "J’aime beaucoup mon école, la Turquie est très belle, tout est parfait.",
+      "tarih": "23.04.2026 03:31"
+    },
+    {
+      "ogrenci": "Cem",
+      "metin": "deneme 4",
+      "tarih": "15.05.2026 17:46"
+    }
+  ],
+  "hocalar": [
+    {
+      "ad": "Hoca Alex",
+      "maas": 40000
+    },
+    {
+      "ad": "Hoca Faruk",
+      "maas": 35000
+    },
+    {
+      "ad": "Hoca Maria",
+      "maas": 80000
+    },
+    {
+      "ad": "Hoca Can",
+      "maas": 38000
+    },
+    {
+      "ad": "Hoca Zeynep",
+      "maas": 50000
+    }
+  ]
+}
